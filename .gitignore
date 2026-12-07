@@ -1,2 +1,10 @@
+# Python virtual environments
+.venv/
+venv/
 venv_spacewalks/
-**/.DS_Store
+
+# Visual Studio Code
+.vscode/
+
+# macOS
+.DS_Store
